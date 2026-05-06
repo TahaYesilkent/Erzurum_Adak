@@ -1,5 +1,5 @@
 import React from 'react';
-import { MessageCircle, ShieldCheck, Video, Users, Package, ArrowRight } from 'lucide-react';
+import {  ShieldCheck, Video, Users, Package, ArrowRight } from 'lucide-react';
 
 // src/assets altındaki fotoğrafları içeri aktarıyoruz
 import koyun1 from '../assets/koyun.jpg';
